@@ -17,14 +17,16 @@ https://www.tablesgenerator.com/markdown_tables
 - index on `session_token, unique: true`
 
 # Routes
-| column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
-| id             | integer   | not null, primary key          |
-| route_name     | string    | not null, indexed, unique      |
-| creator_id     | string    | not null, indexed, foreign key |
-| route_location | string    | not null                       |
-| created_at     | datetime  | not null                       |
-| updated_at     | datetime  | not null                       |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| route_name  | string    | not null, indexed, unique      |
+| creator_id  | string    | not null, indexed, foreign key |
+| location    | string    | not null                       |
+| distance    | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
 - `creator_id` references `user_id`
 - index on `route_name, unique true`
 - index on `creator_id, unique true`
