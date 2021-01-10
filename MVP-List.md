@@ -1,0 +1,32 @@
+# MVP List
+RunWithMe, a MapMyRun clone, is a social media app that allows users to track, share, and comment on running routes with other users.
+
+1. Hosting on Heroku (01/11/2021)
+
+2. New Account creation, login, and guest/demo login (01/12/2021, 2 days)
+- Users can sign in, sign up, log out
+- Users can login with demo account 
+- Users cannot use certain features without logging in
+
+3. Making running routes using map (01/14/2021, 2 days)
+Logged in users can: 
+- Input an address to view an area
+- Create routes by clicking on a map
+- Save and name created routes
+
+4. Friending (01/16/2021, 2 days)
+Logged in users can: 
+- View their friends on a friends list
+- Add other users as friends
+
+5. Comments on runs (01/18/2021, 2 days)
+
+6. Dashboard that tracks completed runs (01/20/2021)
+
+Bonus 1. Cheers for friends
+
+Bonus 2. Search for runs by location
+
+Bonus 3. Goals
+
+7. Production README (01/21/2021)
