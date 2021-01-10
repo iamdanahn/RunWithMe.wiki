@@ -36,6 +36,7 @@ Logged in users can:
 
 ### **Bonus 1. Cheers for friends**
 - Add cheers (ie:likes) to runs (maybe add to comments section)
+- Shows cheer count per route
 
 ### **Bonus 2. Search for runs by location**
 - Enter location and see routes popular routes (seed)
