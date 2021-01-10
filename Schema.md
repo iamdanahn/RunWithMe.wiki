@@ -31,6 +31,17 @@ https://www.tablesgenerator.com/markdown_tables
 - index on `route_name, unique: true`
 - index on `creator_id, unique: true`
 
+# Friending / Friends list
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| friends_id  | string    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+- `friends_id` references `user_id`
+- index on `friends_id, unique: true`
+
 # Comments on run
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -44,3 +55,15 @@ https://www.tablesgenerator.com/markdown_tables
 - index on `author_id, unique: true`
 
 # Cheers (likes)
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| route_id    | string    | not null, indexed, foreign key |
+| user_id     | string    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+- `route_id` references `routes id`
+- `user_id` references `user_id`
+- index on `route_id, unique: true`
+- index on `user_id, unique: true`
