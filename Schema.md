@@ -28,5 +28,19 @@ https://www.tablesgenerator.com/markdown_tables
 | updated_at  | datetime  | not null                       |
 
 - `creator_id` references `user_id`
-- index on `route_name, unique true`
-- index on `creator_id, unique true`
+- index on `route_name, unique: true`
+- index on `creator_id, unique: true`
+
+# Comments on run
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | string    | not null                       |
+| author_id   | string    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+- `author_id` references `user_id`
+- index on `author_id, unique: true`
+
+# Cheers (likes)
