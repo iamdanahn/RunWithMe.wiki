@@ -17,6 +17,7 @@ Logged in users can:
 
 4. Friending (01/16/2021, 2 days)
 Logged in users can: 
+- Search for other users through search bar
 - Add other users as friends
 - View their friends on a friends list
 - Click on friends to view their profile
