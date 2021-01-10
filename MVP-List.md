@@ -30,9 +30,9 @@ Logged in users can:
 
 ### **6. Dashboard that tracks completed runs (01/20/2021)**
 - View a list of finished and not completed runs
-- View details of run
+- View details of run (ie: distance, duration, frequency)
 - Show a mini-map version of the route 
-- Mark uncompleted runs as 'Finished'
+- Mark incomplete runs as 'Finished'
 
 ### **Bonus 1. Cheers for friends**
 - Add cheers (ie:likes) to runs (maybe add to comments section)
@@ -46,7 +46,7 @@ Logged in users can:
 -- goal #
 
 ### **Bonus 4. Awards/Stickers**
-- Add milestones, ie:
+- Add milestones and when achieved, gives award/sticker ie:
 -- Ran 1 mile, 5K, etc
 -- Ran 2/3/4/5x a week
 
