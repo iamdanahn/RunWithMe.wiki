@@ -29,7 +29,7 @@ Logged in users can:
 - Update comment if commenter
 
 ### **6. Dashboard that tracks completed runs (01/20/2021)**
-- View a list of finished and not completed runs
+- View a list of finished and incomplete runs
 - View details of run (ie: distance, duration, frequency)
 - Show a mini-map version of the route 
 - Mark incomplete runs as 'Finished'
