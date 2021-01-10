@@ -12,6 +12,19 @@ https://www.tablesgenerator.com/markdown_tables
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-- index on username, unique: true
-- index on email, unique: true
-- index on session_token, unique: true
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+
+# Routes
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary key          |
+| route_name     | string    | not null, indexed, unique      |
+| creator_id     | string    | not null, indexed, foreign key |
+| route_location | string    | not null                       |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
+- `creator_id` references `user_id`
+- index on `route_name, unique true`
+- index on `creator_id, unique true`
