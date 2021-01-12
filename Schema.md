@@ -58,7 +58,7 @@ https://www.tablesgenerator.com/markdown_tables
 - `author_id` references `user_id`
 - index on `author_id, unique: true`
 
-# Cheers (likes)
+# Cheers (Bonus)
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -70,4 +70,19 @@ https://www.tablesgenerator.com/markdown_tables
 - `route_id` references route's `id`
 - `user_id` references `user_id`
 - index on `route_id, unique: true`
+- index on `user_id, unique: true`
+
+# Goal (Bonus)
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| user_id     | string    | not null, indexed, foreign key |
+| goal_type   | string    | not null                       |
+| goal_number | integer   | not null                       |
+| completed   | boolean   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+- `user_id` references user's `id`
 - index on `user_id, unique: true`
