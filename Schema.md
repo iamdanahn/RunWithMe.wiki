@@ -9,12 +9,16 @@ https://www.tablesgenerator.com/markdown_tables
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| routes          | string    |                           |
+| friends         | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+- can have none/one/many routes // string? integer? will be array
+- can have none/one/many friends // string? integer? will be array
 
 # Routes
 | column name | data type | details                        |
@@ -46,31 +50,36 @@ https://www.tablesgenerator.com/markdown_tables
 - `friends_id` references other user's `user_id`
 - index on `friends_id, unique: true`
 
-# Comments on run
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| body        | string    | not null                       |
-| author_id   | string    | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+# Comments
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary key          |
+| body              | text      | not null                       |
+| commentable_id    | integer   | not null, indexed, foreign key |
+| commentable_type  | string    | not null, indexed, foreign key |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
 
-- `author_id` references `user_id`
-- index on `author_id, unique: true`
+// Polymorphic
+- `commentable_id` references either `routes_id` or other table's instance
+- `commentable_type` references either `route` or other table
+- index on `commentable_id, unique: true`
 
-# Cheers (Bonus)
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| route_id    | string    | not null, indexed, foreign key |
-| user_id     | string    | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 
-- `route_id` references route's `id`
-- `user_id` references `user_id`
-- index on `route_id, unique: true`
-- index on `user_id, unique: true`
+# Cheers (bonus)
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary key          |
+| cheerable_id      | integer   | not null, indexed, foreign key |
+| cheerable_type    | string    | not null, indexed, foreign key |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
+
+// Polymorphic
+- `cheerable_id` references route's or comment's `id`
+- `cheerable_type` references `route` or `comment`
+- index on `cheerable_id, unique: true`
+
 
 # Goal (Bonus)
 | column name | data type | details                        |
