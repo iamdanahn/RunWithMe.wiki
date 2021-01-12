@@ -4,16 +4,23 @@
     users: {
       5: {
         id: 5,
-        username: 'Eric O.'
+        username: 'Eric O.',
+        routes: [1, 2],
+        friends: [6, 7]
       },
       6: {
         id: 6,
-        username: 'Felicia C.'
+        username: 'Felicia C.',
+        routes: [1, 2],
+        friends: [5]
       },
       7: {
         id: 7,
-        username: 'Gary P.'
-      }
+        username: 'Gary P.',
+        routes: [],
+        friends: [5]
+      },
+      allUsers: [5, 6, 7]
     },
 
     routes: {
@@ -43,7 +50,8 @@
         distance: 20 mi,
         startPos: [25.7617, 80.1918],
         endPos: [25.8249, 80.2109]
-      }
+      },
+      allRoutes: [1, 2, 3]
     },
 
     friending: {
@@ -56,23 +64,27 @@
         id: 2,
         userId: 6,
         friendsId: 5
-      }
+      },
+      allFriendings: [1, 2]
     },
 
     comments: {
       1: {
         id: 1,
         body: "Great job Eric! Keep it up!",
-        authorId: 7
-      }
+        commentableId: 1
+        commentableType: "Route"
+      },
+      allComments: [1]
     },
 
     cheers: { (Bonus)
       1: {
         id: 1,
-        routeId: 1,
-        userId: 5
-      }
+        cheerableId: 1,
+        cheerableType: "Goal"
+      },
+      allCheers: [1]
     },
 
     goals: { (Bonus)
@@ -83,7 +95,8 @@
         goalType: "Distance",
         goalNumber: 5,
         complete: false
-      }
+      },
+      allGoals: [1]
     }
 
     errors: {
