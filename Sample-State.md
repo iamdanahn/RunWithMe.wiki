@@ -22,7 +22,7 @@
         routeName: 'Tour de New York',
         creatorId: 7,
         location: 'New York City',
-        distace: 50 mi,
+        distance: 50 mi,
         startPos: [40.7128, 74.0060],
         endPos: [40.8249, 74.2109]
       },
