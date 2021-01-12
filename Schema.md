@@ -35,11 +35,13 @@ https://www.tablesgenerator.com/markdown_tables
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
+| user_id     | string    | not null, indexed, foreign key |
 | friends_id  | string    | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-- `friends_id` references `user_id`
+- `user_id` references current user's `user_id`
+- `friends_id` references other user's `user_id`
 - index on `friends_id, unique: true`
 
 # Comments on run
