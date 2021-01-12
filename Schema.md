@@ -24,6 +24,8 @@ https://www.tablesgenerator.com/markdown_tables
 | creator_id  | string    | not null, indexed, foreign key |
 | location    | string    | not null                       |
 | distance    | integer   | not null                       |
+| start_pos   | float     | not null                       |
+| end_pos     | float     | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -65,7 +67,7 @@ https://www.tablesgenerator.com/markdown_tables
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-- `route_id` references `routes id`
+- `route_id` references route's `id`
 - `user_id` references `user_id`
 - index on `route_id, unique: true`
 - index on `user_id, unique: true`
