@@ -36,11 +36,11 @@
         endPos: [42.8249, 74.2109]
       }
       3: {
-        id: 3
-        routeName: 'Boulevard of Dreams'
+        id: 3,
+        routeName: 'Boulevard of Dreams',
         creatorId: 6,
         location: "Miami, FL",
-        distance: 20 mi
+        distance: 20 mi,
         startPos: [25.7617, 80.1918],
         endPos: [25.8249, 80.2109]
       }
