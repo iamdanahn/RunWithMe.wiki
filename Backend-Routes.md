@@ -13,7 +13,9 @@
   - `GET /api/users/:id` - returns a user's info
 
 ### `routes`
-  - `GET /api/routes` - route's home page / search bar for routes 
+  - `GET /api/routes` 
+    - route's home page (gets all routes that belong to user)  
+    - search bar for routes (gets list of routes that matches with search keywords)
   - `GET /api/routes/:id` - returns a specific route
   - `POST /api/routes` - creates a route
   - `PATCH /api/routes/:id` - edits/updates a route
