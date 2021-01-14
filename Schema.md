@@ -56,6 +56,7 @@ https://www.tablesgenerator.com/markdown_tables
 | updated_at   | datetime  | not null                       |
 
 - index on `user_id, unique: true`
+- `duration` Hours:Mins:Seconds
 
 # Friending / Friends list
 | column name | data type | details                        |
