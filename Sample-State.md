@@ -66,14 +66,23 @@
       1: {
         id: 1,
         userId: 5,
-        friendsId: 6, 7
+        friendId: 6
       }
       2: {
         id: 2,
+        userId: 5,
+        friendId: 7
+      }
+      3: {
+        id: 3,
         userId: 6,
-        friendsId: 5
+        friendId: 5
       },
-      allFriendings: [1, 2]
+      4: {
+        id: 4,
+        userId: 7,
+        friendId: 5
+      }
     },
 
     comments: {
