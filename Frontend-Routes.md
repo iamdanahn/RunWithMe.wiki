@@ -1,1 +1,52 @@
-Frontend stuff
+All pages will have
+`Header` and `Footer` both will have `Navbars`
+
+
+- `/`
+  - `Splash`
+- `/login`
+  - `Session Form`
+- `/signup`
+  - `Session Form`
+- `/users`
+    - Notes:
+      - website does not show all users
+      - users must be searched for
+- `/users/:userId`
+  - `User's Profile Component`
+  - `User's Activity Component`
+    - Notes: 
+      - workouts show cheers and comments only in activity feed
+      - user profile does not show user's friends
+- `/dashboard` 
+  - `CalenderContainer` 
+    - `Workouts Component`
+      - `Workouts Stats` 
+      - `Workouts Index` 
+    - Notes:
+      - shows workout total for the month
+      - shows all workouts
+- `/dashboard/workout/:id`
+  - `Workout Component`
+    - `Workout Index Item` 
+    - Notes: 
+      - shows single workout details
+- `/dashboard/workout/goals` (bonus)
+  - `Goals Component`
+    - `Goals Index`
+      - `Goals Index Item`
+    - Notes:
+      - Create goals here
+      - Shows goal's details 
+- `/dashboard/routes` 
+  - `Route Search Container`
+    - Notes:
+      - Middle page to search or create routes
+      - Normally does not show all of users routes
+      - Can integrate 'search'/'create'/'showing all routes' into 1 page
+- `/dashboard/routes/:id`
+  - `RouteContainer`
+    - `Route Index Item` 
+    - `CRUD`
+    - Notes: 
+      - shows single Route's details
