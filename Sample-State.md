@@ -5,20 +5,14 @@
       5: {
         id: 5,
         username: 'Eric O.',
-        routes: [1, 2],
-        friends: [6, 7]
       },
       6: {
         id: 6,
         username: 'Felicia C.',
-        routes: [1, 2],
-        friends: [5]
       },
       7: {
         id: 7,
         username: 'Gary P.',
-        routes: [],
-        friends: [5]
       },
       allUsers: [5, 6, 7]
     },
@@ -52,6 +46,20 @@
         endPos: [25.8249, 80.2109]
       },
       allRoutes: [1, 2, 3]
+    },
+
+    workouts: {
+      1: {
+        id: 1,
+        user_id: 1,
+        workout_name: "Why did I do this to myself...",
+        route_id: 1,
+        date: 01-13-2021,
+        activity: "running",
+        distance: 50,
+        duration: 10:34:27,
+
+      }
     },
 
     friending: {
