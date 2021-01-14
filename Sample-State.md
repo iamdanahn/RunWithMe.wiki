@@ -1,20 +1,29 @@
 ```js
+
 {
   entities: {
     users: {
-      5: {
-        id: 5,
+      1: {
+        id: 1,
         username: 'Eric O.',
+        email: 'fireball1@gmail.com',
+        birthday: 01-13-1990,
+        gender: M
       },
-      6: {
-        id: 6,
+      2: {
+        id: 2,
         username: 'Felicia C.',
+        email: 'imfaster@yahoo.com',
+        birthday: 03-29-2000,
+        gender: F
       },
-      7: {
-        id: 7,
+      3: {
+        id: 3,
         username: 'Gary P.',
-      },
-      allUsers: [5, 6, 7]
+        email: 'smoothsailing@gmail.com',
+        birthday: 06-14-1986,
+        gender: M
+      }
     },
 
     routes: {
@@ -24,8 +33,10 @@
         creatorId: 7,
         location: 'New York City',
         distance: 50 mi,
-        startPos: [40.7128, 74.0060],
-        endPos: [40.8249, 74.2109]
+        start_pos_lat: 40.7128,
+        start_pos_long: 74.0060,
+        end_pos_lat: 40.8249, 
+        end_pos_long: 74.2109
       },
       2: {
         id: 2,
@@ -33,8 +44,10 @@
         creatorId: 5,
         location: "Catskills, NY",
         distance: 15 mi,
-        startPos: [42.0093, 74.3821],
-        endPos: [42.8249, 74.2109]
+        start_pos_lat: 42.0093, 
+        start_pos_long: 74.3821,
+        end_pos_lat: 42.8249, 
+        end_pos_long: 74.2109
       }
       3: {
         id: 3,
@@ -42,10 +55,11 @@
         creatorId: 6,
         location: "Miami, FL",
         distance: 20 mi,
-        startPos: [25.7617, 80.1918],
-        endPos: [25.8249, 80.2109]
-      },
-      allRoutes: [1, 2, 3]
+        start_pos_lat: 25.7617,
+        start_pos_long: 80.1918,
+        end_pos_lat: 25.8249, 
+        end_pos_long: 80.2109
+      }
     },
 
     workouts: {
@@ -65,23 +79,13 @@
     friending: {
       1: {
         id: 1,
-        userId: 5,
-        friendId: 6
+        userId: 1,
+        friendId: 2
       }
       2: {
         id: 2,
-        userId: 5,
-        friendId: 7
-      }
-      3: {
-        id: 3,
-        userId: 6,
-        friendId: 5
-      },
-      4: {
-        id: 4,
-        userId: 7,
-        friendId: 5
+        userId: 1,
+        friendId: 3
       }
     },
 
@@ -91,8 +95,7 @@
         body: "Great job Eric! Keep it up!",
         commentableId: 1
         commentableType: "Route"
-      },
-      allComments: [1]
+      }
     },
 
     cheers: { (Bonus)
@@ -100,8 +103,7 @@
         id: 1,
         cheerableId: 1,
         cheerableType: "Goal"
-      },
-      allCheers: [1]
+      }
     },
 
     goals: { (Bonus)
@@ -112,8 +114,7 @@
         goalType: "Distance",
         goalNumber: 5,
         complete: false
-      },
-      allGoals: [1]
+      }
     }
 
     errors: {
@@ -121,7 +122,8 @@
       commentForm: ["Cannot be blank"]
     }
 
-    session: { currentUserId: 90}
+    session: { currentUserId: 1}
   }
 }
+
 ```
