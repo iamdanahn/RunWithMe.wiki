@@ -1,5 +1,6 @@
 All pages will have
-`Header` and `Footer` both will have `Navbars`
+`Header` and `Footer` both will have `NavbarComponent`
+`Header`
 
 
 - `/`
@@ -8,21 +9,18 @@ All pages will have
   - `Session Form`
 - `/signup`
   - `Session Form`
-- `/users`
+- `/friends`
     - Notes:
-      - website does not show all users
-      - users must be searched for
-- `/users/:userId`
-  - `User's Profile Component`
-  - `User's Activity Component`
-    - Notes: 
-      - workouts show cheers and comments only in activity feed
-      - user profile does not show user's friends
+      - shows list of friends current user has
+- `/friends/find`
+  - Notes: 
+      - route to search for friends
+      - conatins search bar and shows results
 - `/dashboard` 
   - `CalenderContainer` 
     - `Workouts Component`
-      - `Workouts Stats` 
       - `Workouts Index` 
+      - `Workouts Stats` 
     - Notes:
       - shows workout total for the month
       - shows all workouts
@@ -38,15 +36,20 @@ All pages will have
     - Notes:
       - Create goals here
       - Shows goal's details 
-- `/dashboard/routes` 
+- `/routes`
+  - `Route Index`
+    - `Route Index Item`
+  - Notes:
+    - Displays all of current user's routes
+    - Each route will have an `edit` or `delete` button
+- `/routes/search` 
   - `Route Search Container`
     - Notes:
       - Middle page to search or create routes
       - Normally does not show all of users routes
       - Can integrate 'search'/'create'/'showing all routes' into 1 page
-- `/dashboard/routes/:id`
-  - `RouteContainer`
+- `/routes/:id/edit`
+  - `Route Item Container`
     - `Route Index Item` 
-    - `CRUD`
     - Notes: 
-      - shows single Route's details
+      - shows single Route's details to edit
