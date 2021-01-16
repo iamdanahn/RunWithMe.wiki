@@ -53,3 +53,8 @@ All pages will have
     - `Route Index Item` 
     - Notes: 
       - shows single Route's details to edit
+- `routes/create`
+  - `Route Item Conatiner`
+    - `Route Index Item`
+    - Notes:
+      - renders form to create new route
