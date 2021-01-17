@@ -96,8 +96,9 @@
       1: {
         id: 1,
         body: "Great job Eric! Keep it up!",
-        commentableId: 1
-        commentableType: "Route"
+        commentableId: 1,
+        commentableType: "Route",
+        user_id: 4
       }
     },
 
@@ -106,6 +107,7 @@
         id: 1,
         cheerableId: 1,
         cheerableType: "Goal"
+        user_id: 1
       }
     },
 
@@ -115,8 +117,7 @@
         title: "1st 5k",
         userId: 6,
         goalType: "Distance",
-        goalNumber: 5,
-        complete: false
+        goalNumber: 5
       }
     }
 
