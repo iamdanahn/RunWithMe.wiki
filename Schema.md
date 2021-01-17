@@ -24,21 +24,21 @@ https://www.tablesgenerator.com/markdown_tables
 | column name           | data type | details                        |
 |-----------------------|-----------|--------------------------------|
 | id                    | integer   | not null, primary key          |
-| route_name            | string    | not null, indexed, unique      |
+| route_title           | string    | not null, indexed, unique      |
 | creator_id            | integer   | not null, indexed, foreign key |
 | activity              | string    | not null                       |
 | location              | string    | not null                       |
 | distance              | integer   | not null                       |
-| start_pos_latitude    | float     | not null                       |
-| start_pos_longitude   | float     | not null                       |
-| end_pos_latitude      | float     | not null                       |
-| end_pos_longitude     | float     | not null                       |
+| start_pos_lat         | float     | not null                       |
+| start_pos_lng         | float     | not null                       |
+| end_pos_lat           | float     | not null                       |
+| end_pos_lng           | float     | not null                       |
 | created_at            | datetime  | not null                       |
 | updated_at            | datetime  | not null                       |
 
 - `creator_id` references `user_id`
-- index on `route_name, unique: true`
-- index on `creator_id, unique: true`
+- index on `route_title, unique: true`
+- index on `creator_id`
 - `activity` = dropdown menu
 
 # Workouts
@@ -46,8 +46,8 @@ https://www.tablesgenerator.com/markdown_tables
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | user_id      | integer   | not null, indexed, foreign key |
-| workout_name | string    |                                |
 | route_id     | integer   | indexed, foreign key           |
+| workout_name | string    |                                |
 | date         | date      | not null                       |
 | activity     | string    | not null                       |
 | distance     | integer   |                                |
@@ -106,14 +106,14 @@ https://www.tablesgenerator.com/markdown_tables
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| title       | string    | not null                       |
-| user_id     | string    | not null, indexed, foreign key |
+| title       | string    | not null, indexed              |
+| user_id     | integer   | not null, indexed, foreign key |
 | goal_type   | string    | not null                       |
 | goal_number | integer   | not null                       |
-| completed   | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 - `user_id` references user's `id`
 - index on `user_id, unique: true`
+- index on `title`
 - `goal_type` = dropdown of (# of workouts, distance, or duration)
