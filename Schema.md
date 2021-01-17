@@ -25,7 +25,7 @@ https://www.tablesgenerator.com/markdown_tables
 |-----------------------|-----------|--------------------------------|
 | id                    | integer   | not null, primary key          |
 | route_name            | string    | not null, indexed, unique      |
-| creator_id            | string    | not null, indexed, foreign key |
+| creator_id            | integer   | not null, indexed, foreign key |
 | activity              | string    | not null                       |
 | location              | string    | not null                       |
 | distance              | integer   | not null                       |
