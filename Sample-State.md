@@ -7,21 +7,21 @@
         id: 1,
         username: 'Eric O.',
         email: 'fireball1@gmail.com',
-        birthday: 01-13-1990,
+        birthday: '1990-01-13',
         gender: M
       },
       2: {
         id: 2,
         username: 'Felicia C.',
         email: 'imfaster@yahoo.com',
-        birthday: 03-29-2000,
+        birthday: '2000-03-29',
         gender: F
       },
       3: {
         id: 3,
         username: 'Gary P.',
         email: 'smoothsailing@gmail.com',
-        birthday: 06-14-1986,
+        birthday: '1986-06-14',
         gender: M
       }
     },
@@ -31,7 +31,6 @@
         id: 1,
         routeName: 'Tour de New York',
         creatorId: 7,
-        activity: 'cycling',
         location: 'New York City',
         distance: 50 mi,
         start_pos_lat: 40.7128,
@@ -43,7 +42,6 @@
         id: 2,
         routeName: 'Path of Moguls',
         creatorId: 5,
-        activity: 'running',
         location: "Catskills, NY",
         distance: 15 mi,
         start_pos_lat: 42.0093, 
@@ -55,7 +53,6 @@
         id: 3,
         routeName: 'Boulevard of Dreams',
         creatorId: 6,
-        activity: 'walking',
         location: "Miami, FL",
         distance: 20 mi,
         start_pos_lat: 25.7617,
@@ -68,14 +65,13 @@
     workouts: {
       1: {
         id: 1,
-        user_id: 1,
-        workout_name: "Why did I do this to myself...",
-        route_id: 1,
-        date: 01-13-2021,
-        activity: "running",
+        user_id: user1.id,
+        route_id: route1.id,
+        workout_name: "I can do it!!!",
+        workout_date: '2021-01-13', #Date.new(2021,01,13).to_s(:db),    #'2021-01-13',
+        activity: "cycling",
         distance: 50,
-        duration: 10:34:27,
-
+        duration: 38067
       }
     },
 
@@ -96,9 +92,9 @@
       1: {
         id: 1,
         body: "Great job Eric! Keep it up!",
-        commentableId: 1,
+        commentableId: 1
         commentableType: "Route",
-        user_id: 4
+        user_id: 2
       }
     },
 
@@ -107,7 +103,6 @@
         id: 1,
         cheerableId: 1,
         cheerableType: "Goal"
-        user_id: 1
       }
     },
 
@@ -120,14 +115,17 @@
         goalNumber: 5
       }
     }
+  },
 
-    errors: {
-      login: ["Incorrect username or password"],
-      commentForm: ["Cannot be blank"]
-    }
-
-    session: { currentUserId: 1}
+  errors: {
+    login: ["Incorrect username or password"],
+    commentForm: ["Cannot be blank"]
   }
+
+  session: { 
+    currentUserId: 1
+  }
+  
 }
 
 ```
