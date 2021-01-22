@@ -15,7 +15,6 @@ Logged in users can:
 - Input an address to view an area
 - Create and save routes by clicking on a map
 - Read created routes on My Routes page
-- Mark routes as 'Finished!' or 'Not Completed'
 - Edit route specifications
 - Delete routes
 
