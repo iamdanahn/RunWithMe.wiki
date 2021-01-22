@@ -12,11 +12,11 @@ RunWithMe, a MapMyRun clone, is a social media app that allows users to track, s
 ### **3. Making running routes using map (01/21/2021, 2 days)**
 - Set up Google Maps API
 Logged in users can: 
-- Input an address to view an area
-- Create and save routes by clicking on a map
-- Read created routes on My Routes page
-- Edit route specifications
-- Delete routes
+  - Input an address to view an area
+  - Create and save routes by clicking on a map
+  - Read created routes on My Routes page
+  - Edit route specifications
+  - Delete routes
 
 ### **4. Friending (01/23/2021, 2 days)**
 Logged in users can: 
