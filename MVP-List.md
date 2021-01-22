@@ -10,7 +10,7 @@ RunWithMe, a MapMyRun clone, is a social media app that allows users to track, s
 - Generate Error messages when user signs up/logs in with wrong information
 
 ### **3. Making running routes using map (01/21/2021, 2 days)**
-- Set up Google Maps API
+- Set up Google Maps API. 
 Logged in users can: 
   - Input an address to view an area
   - Create and save routes by clicking on a map
