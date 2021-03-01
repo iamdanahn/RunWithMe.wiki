@@ -29,7 +29,7 @@ Logged in users can:
 - View other users runs/routes and comments (CRUD)
 - Add comments on specific runs (possibly limit it to only friends?)
 - Delete comment if commenter or run owner
-- Update comment if commenter
+- ~~Update comment if commenter~~ <-- functionality doesn't exist
 
 ### **6. Dashboard that tracks completed runs (01/27/2021, 2 days)**
 - View a list of finished and incomplete runs
